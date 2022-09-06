@@ -45,13 +45,12 @@
 - issue-number는 Github의 issue를 발급하고, 생성된 번호를 사용한다.
 
 ```
-feat: ~(Ex. 좋아요) 기능 추가
-fix: ~ 버그 수정
-refactor: ~ 코드 리펙토링
-docs: ~ 문서 수정
-style: ~ 코드 포맷팅, 세미콜론 추가 / 변경
-design: ~ 스타일 추가 / 변경
-test: ~ 테스트 추가 / 변경
+✨ feat: 파일, 폴더, 새로운 기능 추가
+🐛 fix: 버그 수정
+💄 style: 코드 스타일 변경 + UI 변경
+📝 docs: 문서 생성, 추가, 수정 README.md
+♻️ refactor: 코드 리팩토링
+💩 chore: 수정 (JSON 데이터 포맷 변경 / css 변경 등)
 ```
 
 ## 😾 Github branching
