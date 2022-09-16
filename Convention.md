@@ -32,6 +32,7 @@
 - 함수이름은 handle~
 
 ## 😝 Type Conventions
+> https://react-typescript-cheatsheet.netlify.app/docs/basic/getting-started/basic_type_example#more-advice
 - API, library 등의 타입을 정의할 때는 추후 확장에 용이하도록 `interface`를 사용한다.
 - Props, State 등의 타입을 정의할 때는 일관성과 제한적이기 때문에 `type`을 사용한다.
 
