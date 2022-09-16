@@ -31,6 +31,10 @@
 - props는 on~
 - 함수이름은 handle~
 
+## 😝 Type Conventions
+- API, library 등의 타입을 정의할 때는 추후 확장에 용이하도록 `interface`를 사용한다.
+- Props, State 등의 타입을 정의할 때는 일관성과 제한적이기 때문에 `type`을 사용한다.
+
 ## 🙄 Issue Conventions
 
 - Issue 내용은 Todo-List 형식으로 작성한다.
